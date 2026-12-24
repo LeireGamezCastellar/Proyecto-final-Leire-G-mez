@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leire Gámez — Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <!-- LOGO -->
+<div class="star-container">
+    <svg class="logo-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <path d="
+            M50 2
+            C54 38 62 46 98 50
+            C62 54 54 62 50 98
+            C46 62 38 54 2 50
+            C38 46 46 38 50 2Z
+        " fill="#073BFF"/>
+    </svg>
+</div>
+
+    <!-- BOTÓN HAMBURGUESA -->
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+<!-- NAVEGACIÓN -->
+<nav class="navigation" id="main-navigation" aria-label="Main navigation">
+
+    <ul>
+        <li>
+            <a href="index.html#proyectos">My work</a>
+        </li>
+        <li>
+            <a href="index.html#perfil">Profile</a>
+        </li>
+        <li>
+            <a href="index.html#contacto">Contact me!</a>
+        </li>
+    </ul>
+
+</nav>
+
+</header>
+
+
+<!-- PANTALLA PRINCIPAL -->
+<main>
+
+    <section class="hero" id="inicio">
+
+        <div class="name-container">
+            <div class="name-row first-row">
+                <h1 class="name leire">LEIRE</h1>
+                <div class="line line-right"></div>
+            </div>
+
+            <div class="name-row second-row">
+                <div class="line line-left"></div>
+                <h1 class="name gamez">GÁMEZ</h1>
+            </div>
+        </div>
+
+        <div class="description">
+            <p>
+                VIDEOMAPPING, DESIGN &  ANIMATION ;)
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- APARTADO DE PROYECTOS -->
+    <section class="home-projects" id="proyectos">
+
+         <!-- Banda animada -->
+        <div class="section-band">
+            <div class="topic">
+                <span>MY WORK &lt;3 · MY WORK &lt;3 · MY WORK &lt;3 ·</span>
+                <span>MY WORK &lt;3 · MY WORK &lt;3 · MY WORK &lt;3 ·</span>
+            </div>
+        </div>
+
+        <!-- Proyectos -->
+        <div class="project-categories">
+
+            <a href="my-work.html#videomapping" class="category-card">
+                <div class="category-image">
+                    <img src="img/index/mapping_portada.jpg" alt="Proyecto de videomapping">
+                </div>
+                <div class="category-info">
+                    <span>01</span>
+                    <h2>Videomapping</h2>
+                    <p>Space & light</p>
+                </div>
+            </a>
+
+            <a href="my-work.html#design" class="category-card">
+                <div class="category-image">
+                    <img src="img/index/diseño_portada.jpg" alt="Proyecto de diseño">
+                </div>
+                <div class="category-info">
+                    <span>02</span>
+                    <h2>Identity, editorial & digital</h2>
+                    <p>Design</p>
+                </div>
+            </a>
+
+            <a href="my-work.html#animation" class="category-card">
+                <div class="category-image">
+                    <img src="img/index/animacion_portada.png" alt="Proyecto de animación">
+                </div>
+                <div class="category-info">
+                    <span>03</span>
+                    <h2>Motion graphics and 3D</h2>
+                    <p>Animation</p>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- APARTADO DEL PERFIL -->
+
+    <section class="profile-section" id="perfil">
+
+        <!-- Banda animada -->
+        <div class="section-band">
+            <div class="topic">
+                <span>PROFILE · PROFILE · PROFILE · PROFILE · </span>
+                <span aria-hidden="true">PROFILE · PROFILE · PROFILE · PROFILE ·</span>
+            </div>
+        </div>
+
+    <!-- presentación -->
+        <div class="profile-content">
+
+            <div class="profile-heading">
+                <h2>A little bit about me!</h2>
+            </div>
+
+            <div class="profile-description">
+                <p>
+                    I'm a multidisciplinary designer with a background
+                    in graphic design and animation, currently expanding
+                    my skills in UX/UI and web development.
+
+                </p>
+
+                <p>
+                  I create visual experiences across digital and real-world
+                  platforms, combining visual communication, motion and 
+                  interactive design.
+                </p>
+
+                <p>
+                  I'm detail-oriented, adaptable and curious, with strong 
+                  interest in tech and creative problem-solving.
+                </p>
+
+                 <p>
+                  I'm always looking to learn, collaborate and contribute 
+                  to meaningful projects while growing as an artist.
+                </p>
+
+                <a href="#experiencia" class="text-link">
+                    Learn more about my experience ;) ↗
+                </a>
+            </div>
+
+        </div>
+
+
+
+<!-- WORK EXPERIENCE -->
+
+<section class="cv-section" id="experiencia">
+
+    <div class="cv-heading">
+        <span>01</span>
+        <h3>Work experience</h3>
+    </div>
+
+    <div class="cv-table">
+
+        <div class="cv-row cv-header">
+            <span>Where?</span>
+            <span>What?</span>
+            <span>When?</span>
+        </div>
+
+        <div class="cv-row">
+            <span>Rencontres Audiovisuelles</span>
+            <span>Videomapping workshop</span>
+            <span>2025</span>
+        </div>
+
+        <div class="cv-row">
+            <span>Play Marché</span>
+            <span>Videomapping artist residency</span>
+            <span>2025</span>
+        </div>
+
+        <div class="cv-row">
+            <span>Red Cross Ibi</span>
+            <span>Event design</span>
+            <span>2025</span>
+        </div>
+
+        <div class="cv-row">
+            <span>Mapping Me!</span>
+            <span>Videomapping creation</span>
+            <span>2026</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="cv-section" id="educacion">
+
+    <div class="cv-heading">
+        <span>02</span>
+        <h3>Education</h3>
+    </div>
+
+    <div class="cv-table">
+
+        <div class="cv-row cv-header">
+            <span>Where?</span>
+            <span>What?</span>
+            <span>When?</span>
+        </div>
+
+        <div class="cv-row">
+            <span>CEI Madrid</span>
+            <span>UX/UI and web design</span>
+            <span>2026 - current</span>
+        </div>
+
+        <div class="cv-row">
+            <span>EASD Alcoy</span>
+            <span>Graphic Design applied to Animation</span>
+            <span>2022 - 2026</span>
+        </div>
+
+        <div class="cv-row">
+            <span>EASD Alcoy</span>
+            <span>Printed Graphic Product Assistant (APGI)</span>
+            <span>2020 - 2022</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="cv-section" id="skills">
+
+    <div class="cv-heading">
+        <span>03</span>
+        <h3>Skills</h3>
+    </div>
+
+    <div class="skills-content">
+
+        <!-- SOFT SKILLS -->
+
+        <div class="skills-row">
+
+            <div class="cv-heading">
+                <span>01</span>
+                <h4>Soft skills</h4>
+            </div>
+
+            <div class="skills-list">
+                <span>Creative thinking</span>
+                <span>Problem solving</span>
+                <span>Self-learning</span>
+                <span>Attention to detail</span>
+                <span>Adaptability</span>
+                <span>Curiosity</span>
+                <span>First aid</span>
+            </div>
+
+        </div>
+
+
+        <!-- SOFTWARE -->
+
+        <div class="skills-row">
+
+            <div class="cv-heading">
+                <span>02</span>
+                <h4>Software</h4>
+            </div>
+
+            <div class="software-list">
+
+                <div class="software-item">
+                    <span>After Effects</span>
+                    <span class="skill-level">Motion graphics</span>
+                </div>
+
+                <div class="software-item">
+                    <span>Photoshop</span>
+                    <span class="skill-level">Illustration / Graphic design / Image editing</span>
+                </div>
+
+                <div class="software-item">
+                    <span>Illustrator</span>
+                    <span class="skill-level">Vector design</span>
+                </div>
+
+                <div class="software-item">
+                    <span>Blender</span>
+                    <span class="skill-level">3D modeling / 3D animation</span>
+                </div>
+
+                <div class="software-item">
+                    <span>Figma</span>
+                    <span class="skill-level">UX/UI / Social media design</span>
+                </div>
+
+                <div class="software-item">
+                    <span>HTML / CSS / JavaScript</span>
+                    <span class="skill-level">Learning web development</span>
+                </div>
+
+                <div class="software-item">
+                    <span>TouchDesigner</span>
+                    <span class="skill-level">Generative visuals / Interactive design</span>
+                </div>
+
+                <div class="software-item">
+                    <span>MadMapper</span>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- INTERESTS -->
+
+        <div class="skills-row">
+
+            <div class="cv-heading">
+                <span>03</span>
+                <h4>Interests</h4>
+            </div>
+
+            <div class="skills-list">
+                <span>Interactive design</span>
+                <span>Digital art</span>
+                <span>Motion graphics</span>
+                <span>Creative coding</span>
+                <span>Technology</span>
+                <span>Science and visualization</span>
+                <span>Writing</span>
+                <span>Illustration</span>
+                <span>Social Media Management</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Banda animada contacto-->
+    <div class="section-band contact-me">
+            <div class="topic" >
+                <span>CONTACT ME! · CONTACT ME! · CONTACT ME! · </span>
+                <span aria-hidden="true">CONTACT ME! · CONTACT ME! · CONTACT ME! ·</span>
+            </div>
+    </div>
+</section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+
+
+
+        <div class="contact-content">
+
+            <div class="contact-main">
+                <h3>Let's work<br>together!<br> &lt;3 </h3>
+
+                <div class="contact-details">
+                    <p>
+                        Tell me a bit about your ideas
+                    </p>
+
+                    <a href="mailto:lepicmezya@gmail.com">
+                        lepicmezya@gmail.com
+                    </a>
+                    <a href="https://www.instagram.com/lepicmezya/">
+                        My social media: @lepicmezya
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+<!--FOOTER -->
+<footer class="footer">
+    <p>© 2026 Leire Gámez</p>
+
+    <div class="social-links">
+        <a href="https://es.linkedin.com/in/leire-g%C3%A1mez-castellar-b7083a25b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/lepicmezya/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+
+    <a href="#inicio">Go upppp ↑</a>
+</footer>
+
+</body>
+</html>

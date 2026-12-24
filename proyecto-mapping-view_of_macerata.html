@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>View of Macerata — Leire Gámez</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/proyect.css">
+    <script src="js/main.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+    <!-- CABECERA -->
+
+    <header class="header">
+
+        <!-- LOGO -->
+        <div class="star-container">
+            <svg class="logo-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                <path d="
+                    M50 2
+                    C54 38 62 46 98 50
+                    C62 54 54 62 50 98
+                    C46 62 38 54 2 50
+                    C38 46 46 38 50 2Z
+                " fill="#073BFF"/>
+            </svg>
+        </div>
+
+        <!-- BOTÓN HAMBURGUESA -->
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- NAVEGACIÓN PRINCIPAL -->
+        <nav
+            class="navigation"
+            id="main-navigation"
+            aria-label="Main navigation"
+        >
+            <ul>
+                <li>
+                    <a href="index.html#proyectos">My work</a>
+                </li>
+                <li>
+                    <a href="index.html#perfil">Profile</a>
+                </li>
+                <li>
+                    <a href="index.html#contacto">Contact me!</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- GALERÍA DE IMÁGENES Y VÍDEOS -->
+
+    <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Image and video gallery"
+        aria-hidden="true">
+
+        <!-- CERRAR -->
+        <button
+            class="lightbox-close"
+            id="lightbox-close"
+            type="button"
+            aria-label="Close gallery">
+            ×
+        </button>
+
+        <!-- ELEMENTO ANTERIOR -->
+        <button
+            class="lightbox-arrow lightbox-prev"
+            id="lightbox-prev"
+            type="button"
+            aria-label="Previous item">
+            ←
+        </button>
+
+        <!-- CONTENIDO MULTIMEDIA -->
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                src=""
+                alt="">
+
+            <video
+                id="lightbox-video"
+                controls
+                playsinline
+                preload="metadata">
+            </video>
+
+            <div class="lightbox-counter" id="lightbox-counter" aria-live="polite">
+                1 / 6
+            </div>
+
+        </div>
+
+        <!-- ELEMENTO SIGUIENTE -->
+        <button
+            class="lightbox-arrow lightbox-next"
+            id="lightbox-next"
+            type="button"
+            aria-label="Next item">
+            →
+        </button>
+
+    </div>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- ÍNDICE DEL PROYECTO -->
+
+        <nav class="project-index" aria-label="Project sections">
+            <a href="my-work.html">← Back</a>
+            <a href="#overview">Overview</a>
+            <a href="#process">Process</a>
+            <a href="#outcome">Outcome</a>
+        </nav>
+
+
+        <!-- HERO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="name-container">
+
+                <div class="name-row first-row">
+                    <h1 class="name leire"> View of</h1>
+                    <div class="line line-right"></div>
+                </div>
+
+                <div class="name-row second-row">
+                    <div class="line line-left"></div>
+                    <p class="name gamez">Macerata  </p>
+                </div>
+
+            </div>
+
+            <div class="description">
+                <p>
+                    An immersive room for an artist residence by PlayMarche
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- IMAGEN PRINCIPAL DEL PROYECTO -->
+
+        <section class="project-hero">
+
+            <div class="image-box hero-image">
+                <img
+                    src="img/individual_projects/macerata/img1.jpg"
+                    alt="Pop-art videomapping project">
+            </div>
+
+        </section>
+
+
+        <!-- DESCRIPCIÓN GENERAL DEL PROYECTO -->
+
+        <section class="project-overview" id="overview">
+
+            <div class="section-label">
+                <span>01 — PROJECT OVERVIEW</span>
+                <span aria-hidden="true">↓</span>
+            </div>
+
+            <div class="section-content">
+
+                <h2>
+                    An immersive room<br>
+                    <span>showing the view from the clock tower of Macerata</span>
+                </h2>
+
+                <p class="project-description">
+                    A two-minute immersive room featuring an animated illustration
+                    of the view from the clock tower of Macerata.
+                    It shows the passing of time in the city throughout the year,
+                    highlighting its seasonal changes.
+                </p>
+
+                <div class="project-meta">
+
+                    <div class="meta-item">
+                        <span>MY ROLE</span>
+                        <p>2d illustration, animation, post-production</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <span>TOOLS</span>
+                        <p>After Effects, Illustrator</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <span>YEAR</span>
+                        <p>2025</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <span>TYPE</span>
+                        <p>Collaboration with a sound designer</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTEXTO DEL PROYECTO -->
+
+        <section class="project-context">
+
+            <div class="section-label">
+                <span>THE IDEA</span>
+            </div>
+
+            <div class="section-content">
+
+                <h2>
+                    What was the<br>
+                    <span>starting point?</span>
+                </h2>
+
+                <p>
+                    They took us to visit Macerata and the surrounding
+                    area for a week before we started working on the project.
+                    During those visits, I fell in love with the clock tower and
+                    its view. It was something I had never seen before, so I
+                    decided to use it as the theme for the project.
+                </p>
+
+            </div>
+
+            <div class="image-box context-image">
+                <img
+                    src="img/individual_projects/macerata/img2.JPG"
+                    alt="Project concept and initial ideas">
+            </div>
+
+        </section>
+
+
+        <!-- PROCESO CREATIVO -->
+
+        <section class="project-process" id="process">
+
+            <div class="section-label">
+                <span>02 — CREATIVE PROCESS</span>
+            </div>
+
+
+            <!-- PASO 01 -->
+
+            <article class="process-step">
+
+                <div class="step-number">
+                    <span>01</span>
+                    <span>Research</span>
+                </div>
+
+                <div class="step-content">
+                    <h3>References</h3>
+                    <p>
+                        I went back to visit the tower and take as many
+                        pictures as I could. After that, I started researching
+                        different art styles. I went for a colorful dreamy style.
+                    </p>
+                </div>
+
+                <div class="image-box process-image">
+                    <img
+                        src="img/individual_projects/macerata/img3.png"
+                        alt="Moodboard and visual references">
+                </div>
+
+            </article>
+
+
+            <!-- PASO 02 -->
+
+            <article class="process-step">
+
+                <div class="step-number">
+                    <span>02</span>
+                    <span>Development</span>
+                </div>
+
+                <div class="step-content">
+                    <h3>Visual development</h3>
+                    <p>
+                        After choosing my art style, I started tracing the pictures to create a
+                        panoramic view of the city.
+                    </p>
+                </div>
+
+                <div class="image-box process-image">
+                    <img
+                        src="img/individual_projects/macerata/img4.jpg"
+                        alt="Sketches and visual experiments">
+                </div>
+
+            </article>
+
+
+            <!-- PASO 03 -->
+
+            <article class="process-step">
+
+                <div class="step-number">
+                    <span>03</span>
+                    <span>Production</span>
+                </div>
+
+                <div class="step-content">
+                    <h3>Production</h3>
+                    <p>
+                        After illustrating the whole view,
+                        I divided it into sections so I could animate
+                        them together, keeping my laptop's capabilities in mind.<br>
+
+                        I decided to create a wavy animation for the town,
+                        with some seasonal effects, and add the clock to the floor.
+                    </p>
+                </div>
+
+                <div class="image-box process-image">
+                    <img
+                        src="img/individual_projects/macerata/img5.png"
+                        alt="Work in progress and production process">
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- RESULTADO FINAL -->
+
+        <section class="project-outcome" id="outcome">
+
+            <div class="section-label">
+                <span>03 — FINAL OUTCOME</span>
+                <span aria-hidden="true">↓</span>
+            </div>
+
+            <h2>
+                The<br>
+                <span>final result.</span>
+            </h2>
+
+            <div class="image-box outcome-image">
+                <video
+                    src="img/individual_projects/macerata/final.mp4"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Final Pop-art videomapping result">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+
+            <div class="outcome-caption">
+                <p>
+                    This project was a great opportunity to explore a place
+                    that really caught my attention. I enjoyed turning the
+                    view of Macerata into an animated illustration and
+                    experimenting with different ways to bring the landscape
+                    to life. It was also interesting to work with the architecture
+                    of the room and adapt the animations to create an immersive
+                    experience. I'm happy with how the project turned out and
+                    with the chance to explore a more colourful and playful visual style.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- CRÉDITOS DEL PROYECTO -->
+
+        <section class="project-credits">
+
+            <div class="section-label">
+                <span>04 — CREDITS</span>
+            </div>
+
+            <div class="credits-content">
+
+                <div>
+                    <span>PROJECT</span>
+                    <p>View of Macerata</p>
+                </div>
+
+                <div>
+                    <span>CREATIVE DIRECTION</span>
+                    <p>
+                        Leire Gámez
+                    </p>
+                </div>
+
+                <div>
+                    <span>COLLABORATORS</span>
+                    <p>Sound by Karen Mondid, curated by PlayMarche</p>
+                </div>
+
+                <div>
+                    <span>LOCATION</span>
+                    <p>Macerata, Italy</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIGUIENTE PROYECTO -->
+
+        <a href="#" class="next-project" id="random-project">
+
+            <h2>
+                NEXT<br>
+                <span>PROJECT</span>
+            </h2>
+
+        </a>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer">
+
+        <p>© 2026 Leire Gámez</p>
+
+        <div class="social-links">
+
+            <a
+                href="https://es.linkedin.com/in/leire-g%C3%A1mez-castellar-b7083a25b"
+                target="_blank"
+                rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a
+                href="https://www.instagram.com/lepicmezya/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Instagram
+            </a>
+
+        </div>
+
+        <a href="#top">Go up ↑</a>
+
+    </footer>
+
+</body>
+</html>

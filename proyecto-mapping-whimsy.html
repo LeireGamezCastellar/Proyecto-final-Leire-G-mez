@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Whimsy — Leire Gámez</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/proyect.css">
+    <script src="js/main.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+    <!-- CABECERA -->
+
+    <header class="header">
+
+        <!-- LOGO -->
+        <div class="star-container">
+            <svg class="logo-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                <path d="
+                    M50 2
+                    C54 38 62 46 98 50
+                    C62 54 54 62 50 98
+                    C46 62 38 54 2 50
+                    C38 46 46 38 50 2Z
+                " fill="#073BFF"/>
+            </svg>
+        </div>
+
+        <!-- BOTÓN HAMBURGUESA -->
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="main-navigation"
+            type="button"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- NAVEGACIÓN -->
+        <nav
+            class="navigation"
+            id="main-navigation"
+            aria-label="Main navigation"
+        >
+            <ul>
+                <li>
+                    <a href="index.html#proyectos">My work</a>
+                </li>
+                <li>
+                    <a href="index.html#perfil">Profile</a>
+                </li>
+                <li>
+                    <a href="index.html#contacto">Contact me!</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- GALERÍA DE IMÁGENES Y VÍDEOS -->
+
+    <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Image and video gallery"
+        aria-hidden="true"
+    >
+
+        <!-- CERRAR -->
+        <button
+            class="lightbox-close"
+            id="lightbox-close"
+            aria-label="Close gallery"
+            type="button"
+        >
+            ×
+        </button>
+
+        <!-- ELEMENTO ANTERIOR -->
+        <button
+            class="lightbox-arrow lightbox-prev"
+            id="lightbox-prev"
+            aria-label="Previous item"
+            type="button"
+        >
+            ←
+        </button>
+
+        <!-- CONTENIDO MULTIMEDIA -->
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                src=""
+                alt=""
+            >
+
+            <video
+                id="lightbox-video"
+                controls
+                playsinline
+                preload="metadata"
+            >
+            </video>
+
+            <div class="lightbox-counter" id="lightbox-counter" aria-live="polite">
+                1 / 6
+            </div>
+
+        </div>
+
+        <!-- ELEMENTO SIGUIENTE -->
+        <button
+            class="lightbox-arrow lightbox-next"
+            id="lightbox-next"
+            aria-label="Next item"
+            type="button"
+        >
+            →
+        </button>
+
+    </div>
+
+    <main>
+
+        <!-- ÍNDICE DEL PROYECTO -->
+
+        <nav class="project-index" aria-label="Project sections">
+            <a href="my-work.html">← Back</a>
+            <a href="#overview">Overview</a>
+            <a href="#process">Process</a>
+            <a href="#outcome">Outcome</a>
+        </nav>
+
+
+        <!-- PRESENTACIÓN DEL PROYECTO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="name-container">
+
+                <div class="name-row first-row">
+                    <h1 class="name leire">Whimsy</h1>
+                    <div class="line line-right"></div>
+                </div>
+
+                <div class="name-row second-row">
+                    <div class="line line-left"></div>
+                    <p class="name gamez">Videomapping</p>
+                </div>
+
+            </div>
+
+            <div class="description">
+                <p>
+                    Mixmedia Videomapping
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- IMAGEN PRINCIPAL -->
+
+        <section class="project-hero">
+            <div class="image-box hero-image">
+                <img
+                    src="img/individual_projects/whimsy/img1.jpg"
+                    alt="Whimsy mixed-media videomapping project">
+            </div>
+        </section>
+
+
+        <!-- DESCRIPCIÓN GENERAL DEL PROYECTO -->
+
+        <section class="project-overview" id="overview">
+
+            <div class="section-label">
+                <span>01 — PROJECT OVERVIEW</span>
+                <span>↓</span>
+            </div>
+
+            <div class="section-content">
+
+                <h2>
+                    A project exploring<br>
+                    <span>different techniques and themes through video mapping</span>
+                </h2>
+
+                <p class="project-description">
+                    A two-minute video mapping about meditation and a slow,
+                    dreamy lifestyle, using experimental mixed-media techniques such as cyanotype.
+                </p>
+
+                <div class="project-meta">
+
+                    <div class="meta-item">
+                        <span>MY ROLE</span>
+                        <p>The full videomapping</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <span>TOOLS</span>
+                        <p>After Effects, Illustrator, Stop Motion Studio, Premiere</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <span>YEAR</span>
+                        <p>2026</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <span>TYPE</span>
+                        <p>Individual</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTEXTO DEL PROYECTO -->
+
+        <section class="project-context">
+
+            <div class="section-label">
+                <span>THE IDEA</span>
+            </div>
+
+            <div class="section-content">
+
+                <h2>
+                    What was the<br>
+                    <span>starting point?</span>
+                </h2>
+
+                <p>
+                    I had the opportunity to work without a starting theme,
+                    so I decided to create something I hadn't seen much in
+                    the industry: a low-stimulus and chill mapping.
+                </p>
+
+            </div>
+
+            <div class="image-box context-image">
+                <img
+                    src="img/individual_projects/whimsy/img2.png"
+                    alt="Project concept and initial ideas">
+            </div>
+
+        </section>
+
+
+        <!-- PROCESO CREATIVO -->
+
+        <section class="project-process" id="process">
+
+            <div class="section-label">
+                <span>02 — CREATIVE PROCESS</span>
+            </div>
+
+
+            <!-- PASO 01 -->
+
+            <article class="process-step">
+
+                <div class="step-number">
+                    <span>01</span>
+                    <span>Research</span>
+                </div>
+
+                <div class="step-content">
+                    <h3>References</h3>
+                    <p>
+                        I started by searching for a visual style and creating
+                        a moodboard on Pinterest. I decided to experiment with a dreamy,
+                        colourful style full of little shiny details.
+                    </p>
+                </div>
+
+                <div class="image-box process-image">
+                    <img
+                        src="img/individual_projects/whimsy/img3.png"
+                        alt="Moodboard and visual references">
+                </div>
+
+            </article>
+
+
+            <!-- PASO 02 -->
+
+            <article class="process-step">
+
+                <div class="step-number">
+                    <span>02</span>
+                    <span>Development</span>
+                </div>
+
+                <div class="step-content">
+                    <h3>Visual development</h3>
+                    <p>
+                        Due to the lack of time, I went straight into animating.
+                        I experimented with different compositions and later started
+                        creating a storyboard to build a narrative around the shape of
+                        the building. I wanted to represent a meditative state.
+                    </p>
+                </div>
+
+                <div class="image-box process-image">
+                    <img
+                        src="img/individual_projects/whimsy/img4.png"
+                        alt="Mask of the buiding">
+                </div>
+
+            </article>
+
+
+            <!-- PASO 03 -->
+
+            <article class="process-step">
+
+                <div class="step-number">
+                    <span>03</span>
+                    <span>Production</span>
+                </div>
+
+                <div class="step-content">
+                    <h3>Production</h3>
+                    <p>
+                        After experimenting with different animations and techniques,
+                        I started working on the final animations to fit the building.
+                        I decided to experiment with some mixed-media art and visual effects.
+                        After that, I worked on the sound to match the theme, using sounds
+                        that are usually associated with relaxation.
+                    </p>
+                </div>
+
+                <div class="image-box process-image">
+                    <img
+                        src="img/individual_projects/whimsy/img5.png"
+                        alt="Work in progress and production process">
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- RESULTADO FINAL -->
+
+        <section class="project-outcome" id="outcome">
+
+            <div class="section-label">
+                <span>03 — FINAL OUTCOME</span>
+                <span>↓</span>
+            </div>
+
+            <h2>
+                The<br>
+                <span>final result.</span>
+            </h2>
+
+            <div class="image-box outcome-image">
+                <video
+                    src="img/individual_projects/whimsy/final.mp4"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Final Whimsy mixed-media videomapping result"
+                >
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+
+            <div class="outcome-caption">
+                <p>
+                    This project gave me the opportunity to experiment
+                    with a different kind of video mapping. I enjoyed
+                    exploring mixed-media techniques, playing with colours
+                    and creating a slower visual experience. It was
+                    interesting to work without a starting theme and
+                    develop my own idea from scratch. I wanted to create
+                    something different from the usual fast-paced mappings,
+                    focusing more on the atmosphere and the feeling it could create.
+                    I'm happy with the result and with everything I learned during the process.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- CRÉDITOS DEL PROYECTO -->
+
+        <section class="project-credits">
+
+            <div class="section-label">
+                <span>04 — CREDITS</span>
+            </div>
+
+            <div class="credits-content">
+
+                <div>
+                    <span>PROJECT</span>
+                    <p>Whimsy, a mixmedia video mapping</p>
+                </div>
+
+                <div>
+                    <span>CREATIVE DIRECTION</span>
+                    <p>
+                        Leire Gámez
+                    </p>
+                </div>
+
+                <div>
+                    <span>LOCATION</span>
+                    <p>Medina del Campo, Spain</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIGUIENTE PROYECTO -->
+
+        <a href="#" class="next-project" id="random-project">
+
+            <h2>
+                NEXT<br>
+                <span>PROJECT</span>
+            </h2>
+
+        </a>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer">
+
+        <p>© 2026 Leire Gámez</p>
+
+        <div class="social-links">
+            <a
+                href="https://es.linkedin.com/in/leire-g%C3%A1mez-castellar-b7083a25b"
+                target="_blank"
+                rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a
+                href="https://www.instagram.com/lepicmezya/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Instagram
+            </a>
+        </div>
+
+        <a href="#top">Go up ↑</a>
+
+    </footer>
+
+</body>
+</html>
